@@ -41,17 +41,11 @@ The app applies the saved scaler and sends the input columns in the order expect
 
 ## Screenshots
 
-Add screenshots of the running application to the `screenshots/` folder and update the image paths below. Suggested captures are the input form and a prediction result.
+Add screenshots of the running application 
+<img width="1920" height="1080" alt="Screenshot (1556)" src="https://github.com/user-attachments/assets/c929eccf-2073-48b8-aca1-943714f3cdc6" />
 
-<!-- Replace these paths with screenshots once added. -->
+<img width="1920" height="1080" alt="Screenshot (1557)" src="https://github.com/user-attachments/assets/bf4d5247-4edf-443b-89d3-c15a5e878384" />
 
-### Input form
-
-![Heart disease prediction form](screenshots/input-form.png)
-
-### Prediction result
-
-![Example prediction result](screenshots/prediction-result.png)
 
 ## Notes
 
