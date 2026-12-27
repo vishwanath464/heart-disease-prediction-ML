@@ -42,6 +42,8 @@ The app applies the saved scaler and sends the input columns in the order expect
 ## Screenshots
 
 Add screenshots of the running application 
+<img width="1920" height="1080" alt="Screenshot (1555)" src="https://github.com/user-attachments/assets/36c59d11-71ca-4fa2-aa55-e0f91c0f0895" />
+
 <img width="1920" height="1080" alt="Screenshot (1556)" src="https://github.com/user-attachments/assets/c929eccf-2073-48b8-aca1-943714f3cdc6" />
 
 <img width="1920" height="1080" alt="Screenshot (1557)" src="https://github.com/user-attachments/assets/bf4d5247-4edf-443b-89d3-c15a5e878384" />
